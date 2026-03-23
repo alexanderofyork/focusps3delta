@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.aps
+
+# Build output
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# NuGet (keep packages.config, ignore downloaded packages)
+packages/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
